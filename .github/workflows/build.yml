@@ -29,14 +29,14 @@ jobs:
       MISE_EXEC_AUTO_INSTALL: 'false'
 
     steps:
-      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.4
         with:
           save-cache: true
 
       - run: pnpm lint
 
       - name: Install the workflow linters
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@v5.4.0
         with:
           install_args: jactionlint shellcheck zizmor
 
@@ -54,13 +54,13 @@ jobs:
 
     steps:
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+        uses: containerbase/internal-tools/setup@v5.5.4
 
       - name: build
         run: pnpm build
 
       - name: upload dist
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: dist
           path: |
@@ -94,13 +94,13 @@ jobs:
       id-token: write # required for codecov OIDC
 
     steps:
-      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.4
         with:
           save-cache: true
           node-version: ${{ matrix.node }}
 
       - name: fetch dist
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        uses: actions/download-artifact@v8.0.2
         with:
           name: dist
           path: dist
@@ -109,7 +109,7 @@ jobs:
 
       - name: Codecov test results
         if: github.event_name != 'merge_group' && !cancelled()
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@v7.1.1
         with:
           use_oidc: true
           report_type: test_results
@@ -117,7 +117,7 @@ jobs:
 
       - name: Codecov coverage results
         if: github.event_name != 'merge_group'
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@v7.1.1
         with:
           use_oidc: true
           flags: node${{ matrix.node }}-${{ runner.os }}
@@ -139,7 +139,7 @@ jobs:
 
     steps:
       # full checkout for semantic-release, which pushes with its own token
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
           fetch-depth: 0
@@ -147,12 +147,12 @@ jobs:
           filter: blob:none # we don't need all blobs
 
       - name: ⚙️ Setup
-        uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+        uses: containerbase/internal-tools/setup@v5.5.4
         with:
           checkout: false
 
       - name: fetch dist
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        uses: actions/download-artifact@v8.0.2
         with:
           name: dist
           path: dist
