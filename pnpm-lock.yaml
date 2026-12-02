@@ -32,8 +32,8 @@ importers:
         specifier: 24.0.6
         version: 24.0.6
       '@types/node':
-        specifier: 24.19.3
-        version: 24.19.3
+        specifier: 24.19.4
+        version: 24.19.4
       '@vitest/coverage-v8':
         specifier: 5.1.1
         version: 5.1.1(vitest@5.1.1)
@@ -72,7 +72,7 @@ importers:
         version: 3.0.8
       vitest:
         specifier: 5.1.1
-        version: 5.1.1(@types/node@24.19.3)(@vitest/coverage-v8@5.1.1)(vite@8.3.8)
+        version: 5.1.1(@types/node@24.19.4)(@vitest/coverage-v8@5.1.1)(vite@8.3.8)
 
 packages:
 
@@ -699,8 +699,8 @@ packages:
   '@types/moo@0.5.10':
     resolution: {integrity: sha512-W6KzyZjXUYpwQfLK1O1UDzqcqYlul+lO7Bt71luyIIyNlOZwJaNeWWdqFs1C/f2hohZvUFHMk6oFNe9Rg48DbA==}
 
-  '@types/node@24.19.3':
-    resolution: {integrity: sha512-oGTg5CEII0QAZVprxcT2xjcfKtZWOVSCk8nM5r3GwR1urRibeo2pj4pbYox9A326cJe6AzaV9DiC1uxiRSno2A==}
+  '@types/node@24.19.4':
+    resolution: {integrity: sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==}
 
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
@@ -2906,7 +2906,7 @@ snapshots:
 
   '@types/moo@0.5.10': {}
 
-  '@types/node@24.19.3':
+  '@types/node@24.19.4':
     dependencies:
       undici-types: 7.24.6
 
@@ -2982,7 +2982,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.1(@types/node@24.19.3)(@vitest/coverage-v8@5.1.1)(vite@8.3.8)
+      vitest: 5.1.1(@types/node@24.19.4)(@vitest/coverage-v8@5.1.1)(vite@8.3.8)
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -2997,7 +2997,7 @@ snapshots:
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.3.8(@types/node@24.19.3)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@24.19.4)(yaml@2.9.1)
 
   '@vitest/spy@5.1.1': {}
 
@@ -4313,7 +4313,7 @@ snapshots:
       spdx-correct: 3.2.0
       spdx-expression-parse: 3.0.1
 
-  vite@8.3.8(@types/node@24.19.3)(yaml@2.9.1):
+  vite@8.3.8(@types/node@24.19.4)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4321,11 +4321,11 @@ snapshots:
       rolldown: 1.2.19
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 24.19.3
+      '@types/node': 24.19.4
       fsevents: 2.3.3
       yaml: 2.9.1
 
-  vitest@5.1.1(@types/node@24.19.3)(@vitest/coverage-v8@5.1.1)(vite@8.3.8):
+  vitest@5.1.1(@types/node@24.19.4)(@vitest/coverage-v8@5.1.1)(vite@8.3.8):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.1.1(vite@8.3.8)
@@ -4339,10 +4339,10 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.8(@types/node@24.19.3)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@24.19.4)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 24.19.3
+      '@types/node': 24.19.4
       '@vitest/coverage-v8': 5.1.1(vitest@5.1.1)
     transitivePeerDependencies:
       - msw
